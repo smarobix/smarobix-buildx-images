@@ -5,7 +5,7 @@
 # every cached layer, and pull requests cannot refresh the registry cache, so a
 # silent bump turns the next pull request that builds this image into a cold
 # rebuild.
-FROM arm32v7/ubuntu:jammy@sha256:f3f54b94eac58a93aaae1a9005fc3139f6d835c9ce34281ce8ef5bccf436fe19
+FROM arm32v7/ubuntu:jammy@sha256:9d55205dbe4d1b0337b7c9b9f8a2fd1c18900712a4a723358cb95d2e2e28becf
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ROS_DISTRO=humble
